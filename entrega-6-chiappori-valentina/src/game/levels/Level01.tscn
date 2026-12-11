@@ -500,3 +500,4 @@ shape = SubResource("RectangleShape2D_wqx7g")
 [connection signal="return_selected" from="UILayer/DefeatMenu" to="." method="_on_return_requested"]
 
 [editable path="Environment/Objects/Obstacles/Obstacle3"]
+[connection signal="return_selected" from="UILayer/PauseMenu" to="." method="_on_return_requested"]

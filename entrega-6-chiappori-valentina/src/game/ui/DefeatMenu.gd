@@ -23,8 +23,10 @@ func _on_hp_changed(hp: int, _hp_max: int) -> void:
 
 
 func _on_retry_button_pressed() -> void:
+	hide()
 	retry_selected.emit()
 
 
 func _on_return_button_pressed() -> void:
+	hide()
 	return_selected.emit()

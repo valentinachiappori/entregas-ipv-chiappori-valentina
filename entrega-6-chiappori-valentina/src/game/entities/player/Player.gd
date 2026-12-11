@@ -178,7 +178,7 @@ func sum_mana(amount: float) -> void:
 		mana_regen_tween = create_tween()
 		var duration: float = (max_mana - mana) * mana_recovery_time / max_mana
 		mana_regen_tween.tween_method(
-			_update_passive_prop.bind(max_mana, &"mana", stamina_changed),
+			_update_passive_prop.bind(max_mana, &"mana", mana_changed),
 			mana, max_mana, duration,
 		).set_delay(mana_recovery_delay)
 
