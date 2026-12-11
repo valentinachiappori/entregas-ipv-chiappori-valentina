@@ -39,6 +39,9 @@ jobs:
 
           mkdir -p _site/entrega-6
           cp -r entrega-6-chiappori-valentina/export/* _site/entrega-6/
+ 
+          mkdir -p _site/entrega-7
+          cp -r entrega-7-chiappori-valentina/export/* _site/entrega-7/
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
